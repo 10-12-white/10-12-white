@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![Profile Views](https://komarev.com/ghpvc/?username=10-12-white)
+![Profile Views Since this Feature was added](https://komarev.com/ghpvc/?username=10-12-white)
 
 <!--
 **10-12-white/10-12-white** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
